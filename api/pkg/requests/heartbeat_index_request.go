@@ -6,7 +6,7 @@ import (
 	"github.com/NdoleStudio/http-sms-manager/pkg/repositories"
 )
 
-// HeartbeatIndex is the payload fetching entities.Message sent between 2 numbers
+// HeartbeatIndex is the payload for fetching entities.Heartbeat of a phone number
 type HeartbeatIndex struct {
 	request
 	Skip  string `json:"skip" query:"skip"`
